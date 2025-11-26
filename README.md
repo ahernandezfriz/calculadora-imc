@@ -1,50 +1,42 @@
-# Welcome to your Expo app 👋
+📱 Calculadora IMC - React Native
+Una aplicación móvil moderna y minimalista para calcular el Índice de Masa Corporal (IMC). Diseñada con un enfoque en la experiencia de usuario (UI/UX) utilizando tonos pastel y una interfaz limpia.
+✨ Características
+🎨 Diseño Moderno: Interfaz minimalista creada con Tailwind CSS (NativeWind).
+⚡ Rápida y Fluida: Construida sobre la arquitectura de Expo.
+📱 Multiplataforma: Código base listo para Android e iOS.
+🧩 Arquitectura Modular: Componentes reutilizables y código limpio.
+🖼️ Iconografía: Uso de lucide-react-native para una estética visual consistente.
+🛠️ Tecnologías Usadas
+React Native (Framework Principal)
+Expo (Entorno de desarrollo)
+NativeWind (Tailwind CSS para móviles)
+React Native Safe Area Context (Manejo de notches y áreas seguras)
+Expo Linear Gradient (Fondos degradados)
+🚀 Cómo ejecutar el proyecto
+Sigue estos pasos para probar la aplicación en tu entorno local:
+Clonar el repositorio
+git clone [https://github.com/TU_USUARIO/calculadora-imc-movil.git](https://github.com/TU_USUARIO/calculadora-imc-movil.git)
+cd calculadora-imc-movil
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+Instalar dependencias
+npm install
 
-1. Install dependencies
 
-   ```bash
-   npm install
-   ```
+Ejecutar la aplicación
+npx expo start -c
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Probar en tu dispositivo
+Escanea el código QR con la app Expo Go (Android) o la cámara (iOS).
+O presiona a para abrir en emulador Android.
+📂 Estructura del Proyecto
+El proyecto sigue una estructura modular para facilitar la escalabilidad:
+/
+├── App.js              # Punto de entrada principal
+├── src/
+│   ├── components/     # Componentes reutilizables (Header, Inputs, Botones)
+│   └── utils/          # Lógica de negocio (Cálculo matemático del IMC)
+├── assets/             # Imágenes e iconos
+├── global.css          # Configuración de estilos Tailwind
+└── ...config files
