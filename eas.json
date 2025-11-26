@@ -1,0 +1,29 @@
+{
+    "cli": {
+      "version": ">= 7.0.0"
+    },
+   
+    "build": {
+      "development": {
+        "developmentClient": true,
+        "distribution": "internal"
+      },
+      "preview": {
+        "android": {
+          "buildType": "apk"
+        },
+        "env": {
+            "EAS_NO_VCS": "1",
+            "SKIP_EXPO_DOCTOR": "1"
+        }
+      },
+      "production": {
+        "android": {
+          "buildType": "app-bundle"
+        }
+      }
+    },
+    "submit": {
+      "production": {}
+    }
+  }
